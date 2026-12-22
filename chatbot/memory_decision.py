@@ -8,7 +8,8 @@ client = Groq(
     api_key=os.getenv("GROQ_API_KEY")
 )
 
-MODEL = "llama-3.3-70b-versatile"
+# MODEL = "llama-3.3-70b-versatile"
+MODEL="openai/gpt-oss-20b"
 
 
 def should_save_memory(user_message):
@@ -64,3 +65,5 @@ User message:
     decision = response.choices[0].message.content.strip().upper()
 
     return decision == "YES"
+
+

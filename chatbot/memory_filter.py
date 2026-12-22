@@ -8,7 +8,8 @@ client = Groq(
     api_key=os.getenv("GROQ_API_KEY")
 )
 
-MODEL = "llama-3.3-70b-versatile"
+# MODEL = "llama-3.3-70b-versatile"
+MODEL="openai/gpt-oss-20b"
 
 
 def should_replace_memory(old_memory, new_memory):
